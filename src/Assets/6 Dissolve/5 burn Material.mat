@@ -21,7 +21,7 @@ Material:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: 5 burn Material
-  m_Shader: {fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}
+  m_Shader: {fileID: -6465566751694194690, guid: 05e388e04d9429142a954503b8a1b25e, type: 3}
   m_Parent: {fileID: 0}
   m_ModifiedSerializedProperties: 0
   m_ValidKeywords: []
@@ -30,8 +30,7 @@ Material:
   m_EnableInstancingVariants: 0
   m_DoubleSidedGI: 0
   m_CustomRenderQueue: -1
-  stringTagMap:
-    RenderType: Opaque
+  stringTagMap: {}
   disabledShaderPasses:
   - MOTIONVECTORS
   m_LockedProperties: 
@@ -78,12 +77,28 @@ Material:
         m_Texture: {fileID: 0}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
+    - _SampleTexture2D_1d45ed6bbf8d4336ae3d7c4b37c8a78d_Texture_1_Texture2D:
+        m_Texture: {fileID: 2800000, guid: 8fe2587bb1656ef45a6f3577013d47aa, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SampleTexture2D_25d58d283af14fbb983b4c5a49e14b47_Texture_1_Texture2D:
+        m_Texture: {fileID: 2800000, guid: 3e3ffaba413869f4dbd0aea35258c8e1, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
     - _SampleTexture2D_396b52e355454db5a90b174ee8cee71a_Texture_1_Texture2D:
         m_Texture: {fileID: 2800000, guid: 3b9ccf58c6ae035458e41de40b0a9eee, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _SampleTexture2D_bf7da1fb1753493283328388d3144d04_Texture_1_Texture2D:
         m_Texture: {fileID: 2800000, guid: b72c41ba164e6fd40a1382e49faaae38, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SampleTexture2D_f8f49d5584fa4440b66326f5f2deed3d_Texture_1_Texture2D:
+        m_Texture: {fileID: 2800000, guid: d97a8eb8548d8234da8597e3bec898c5, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SampleTexture2D_fefff5b700594cfe88eee2412e1338bf_Texture_1_Texture2D:
+        m_Texture: {fileID: 2800000, guid: 452d803155917c440921401bedc42eb9, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _SampleTexture2D_ff3ded1fa26841fc82b2d67c60a0d3e4_Texture_1_Texture2D:
@@ -138,6 +153,7 @@ Material:
     - _SrcBlend: 1
     - _SrcBlendAlpha: 1
     - _Surface: 0
+    - _Threshold: 0.379
     - _WorkflowMode: 1
     - _XRMotionVectorsPass: 1
     - _ZWrite: 1
